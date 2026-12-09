@@ -69,7 +69,7 @@
     <value>نشطة</value>
   </data>
   <data name="ActiveHelp" xml:space="preserve">
-    <value>أزل التحديد لإيقافها مؤقتًا: لن تُنشأ مكالمات حتى يتم استئنافها.</value>
+    <value>أزل التحديد لإيقاف التكرار مؤقتًا. سيُستأنف إنشاء البلاغات عند إعادة التفعيل.</value>
   </data>
   <data name="AddTime" xml:space="preserve">
     <value>إضافة وقت</value>
@@ -87,7 +87,7 @@
     <value>أقرّ بها {0}</value>
   </data>
   <data name="AlertCreateCall" xml:space="preserve">
-    <value>إنشاء المكالمة</value>
+    <value>إنشاء البلاغ</value>
   </data>
   <data name="AlertDismiss" xml:space="preserve">
     <value>تجاهل</value>
@@ -96,22 +96,22 @@
     <value>ملاحظة (اختيارية): لماذا أُغلق هذا التنبيه؟</value>
   </data>
   <data name="AlertKindCreateFailed" xml:space="preserve">
-    <value>تعذّر إنشاء المكالمة</value>
+    <value>تعذّر إنشاء البلاغ</value>
   </data>
   <data name="AlertKindDispatchDue" xml:space="preserve">
     <value>حان وقت الإرسال</value>
   </data>
   <data name="AlertKindMissed" xml:space="preserve">
-    <value>فائتة: لم تُنشأ المكالمة في الوقت المحدد</value>
+    <value>فات الموعد دون إنشاء البلاغ</value>
   </data>
   <data name="AlertKindNoResources" xml:space="preserve">
-    <value>تعذّر إرسال أي أحد: المكالمة معلقة</value>
+    <value>البلاغ معلّق لعدم توفّر جهة مستجيبة</value>
   </data>
   <data name="AlertKindResourcesUnavailable" xml:space="preserve">
     <value>أُرسلت دون بعض الموارد المختارة</value>
   </data>
   <data name="AlertOpenCall" xml:space="preserve">
-    <value>فتح المكالمة</value>
+    <value>فتح البلاغ</value>
   </data>
   <data name="AlertReasonDepartmentUnavailable" xml:space="preserve">
     <value>تعذّر تحميل القسم.</value>
@@ -123,10 +123,10 @@
     <value>لم تُختر أي موارد ولم تطابق أي بطاقة تشغيل.</value>
   </data>
   <data name="AlertReasonSaveFailed" xml:space="preserve">
-    <value>فشل حفظ المكالمة؛ تُعاد المحاولة حتى موعدها.</value>
+    <value>تعذّر حفظ البلاغ. ستتكرر المحاولة حتى موعده.</value>
   </data>
   <data name="AlertSchedule" xml:space="preserve">
-    <value>المكالمة المتكررة</value>
+    <value>البلاغ المتكرر</value>
   </data>
   <data name="AlertUnavailable" xml:space="preserve">
     <value>غير متاح: {0}</value>
@@ -138,19 +138,19 @@
     <value>الموعد</value>
   </data>
   <data name="AlertsBanner" xml:space="preserve">
-    <value>{0} من تنبيهات المكالمات المتكررة بحاجة إلى انتباه.</value>
+    <value>تنبيهات البلاغات المتكررة التي تحتاج إلى متابعة: {0}.</value>
   </data>
   <data name="AlertsBannerLink" xml:space="preserve">
     <value>مراجعة</value>
   </data>
   <data name="AlertsHelp" xml:space="preserve">
-    <value>يُبلَّغون (إشعار أو رسالة نصية أو بريد حسب إعداداتهم) عند تعذّر إنشاء مكالمة أو فواتها أو عدم إمكانية إرسال أحد أو عدم توفر الموارد المختارة أو حاجة المرسل لإرسالها. إن لم يُختر أحد: من أنشأ الجدول.</value>
+    <value>يتلقّى المحددون تنبيهًا حسب إعداداتهم عند تعذّر إنشاء بلاغ، أو فوات موعده، أو تعذّر إرساله، أو غياب الموارد المحددة، أو الحاجة إلى إرساله يدويًا. إذا لم تحدد أحدًا، يصل التنبيه إلى منشئ الجدول.</value>
   </data>
   <data name="AlertsTitle" xml:space="preserve">
     <value>يحتاج إلى انتباه</value>
   </data>
   <data name="AvailabilityHelp" xml:space="preserve">
-    <value>عند إرسال المكالمة، تُستبعد الوحدات والأعضاء المختارون غير المتاحين (في مكالمة أخرى، خارج الخدمة، خارج المناوبة) ويُنبَّه المرسل. إذا لم يبقَ أحد، تُعلَّق المكالمة كمعلقة بانتظار المرسل.</value>
+    <value>عند إرسال البلاغ، تُستبعد الوحدات والأفراد غير المتاحين، مثل المكلّفين ببلاغ آخر أو من هم خارج الخدمة أو المناوبة. يتلقّى مأمور العمليات تنبيهًا، ويظل البلاغ معلّقًا إذا لم يتوفر أحد.</value>
   </data>
   <data name="Calendar" xml:space="preserve">
     <value>التقويم</value>
@@ -168,19 +168,19 @@
     <value>خط العرض، خط الطول (اختياري). اتركه فارغًا لتحديد موقع العنوان.</value>
   </data>
   <data name="CreateNow" xml:space="preserve">
-    <value>إنشاء المكالمة الآن</value>
+    <value>إنشاء البلاغ الآن</value>
   </data>
   <data name="CreatedByRecurringCall" xml:space="preserve">
-    <value>أُنشئت هذه المكالمة بواسطة مكالمة متكررة.</value>
+    <value>أُنشئ هذا البلاغ من جدول بلاغات متكررة.</value>
   </data>
   <data name="CreationMode" xml:space="preserve">
-    <value>من يرسل كل مكالمة</value>
+    <value>من يرسل كل بلاغ</value>
   </data>
   <data name="CreationModeAutomatic" xml:space="preserve">
-    <value>تلقائيًا: تُنشأ كل مكالمة مسبقًا وتُرسل عند حلول موعدها</value>
+    <value>تلقائيًا: يُنشأ البلاغ مسبقًا ويُرسل في موعده</value>
   </data>
   <data name="CreationModeDispatcher" xml:space="preserve">
-    <value>المرسل: لا يُنشأ شيء مسبقًا؛ يُنبَّه المرسل عند حلول موعد كل مكالمة ويرسلها</value>
+    <value>مأمور العمليات: يتلقى تنبيهًا عند الموعد لينشئ البلاغ ويرسله</value>
   </data>
   <data name="DatesFrom" xml:space="preserve">
     <value>من {0}</value>
@@ -192,22 +192,22 @@
     <value>حذف</value>
   </data>
   <data name="DeleteConfirm" xml:space="preserve">
-    <value>هل تريد حذف هذه المكالمة المتكررة؟ لن تُنشأ منها مكالمات أخرى.</value>
+    <value>هل تريد حذف هذا البلاغ المتكرر؟ سيتوقف إنشاء البلاغات من جدوله.</value>
   </data>
   <data name="DeleteRecurringCall" xml:space="preserve">
-    <value>حذف المكالمة المتكررة</value>
+    <value>حذف البلاغ المتكرر</value>
   </data>
   <data name="DeleteUpcoming" xml:space="preserve">
-    <value>احذف أيضًا {0} من المكالمات القادمة التي أنشأتها مسبقًا</value>
+    <value>حذف {0} من البلاغات القادمة التي أُنشئت مسبقًا أيضًا</value>
   </data>
   <data name="DeletedMessage" xml:space="preserve">
-    <value>تم حذف المكالمة المتكررة.</value>
+    <value>حُذف البلاغ المتكرر.</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>الوصف</value>
   </data>
   <data name="DescriptionHelp" xml:space="preserve">
-    <value>الغرض من هذا الجدول وأي شيء يجب أن يعرفه المرسل. يُحفظ في الجدول ولا يُنسخ إلى مكالماته.</value>
+    <value>اذكر غرض الجدول وما يحتاج مأمور العمليات إلى معرفته. يُحفظ الوصف في الجدول فقط.</value>
   </data>
   <data name="Destination" xml:space="preserve">
     <value>الوجهة</value>
@@ -219,10 +219,10 @@
     <value>منشأة الوجهة</value>
   </data>
   <data name="DispatchHelp" xml:space="preserve">
-    <value>إلى من تُرسل كل مكالمة. اترك الكل فارغًا ليختار المرسل: عند حلول موعد المكالمة تُعلَّق كمعلقة ويُنبَّه المرسل.</value>
+    <value>حدد الجهات التي سيُرسل إليها كل بلاغ. إذا تركتها فارغة، يُحفظ البلاغ معلّقًا عند موعده ويتلقى مأمور العمليات تنبيهًا لاختيار الجهات.</value>
   </data>
   <data name="DueHelp" xml:space="preserve">
-    <value>حان وقت إرسال هذه المكالمة. أرسلها الآن، أو أنشئها أولًا لتعديلها، أو تخطها.</value>
+    <value>حان موعد إرسال البلاغ. أرسله الآن، أو أنشئه لتعديله أولًا، أو تخطّه.</value>
   </data>
   <data name="DueTitle" xml:space="preserve">
     <value>إرسال: {0}</value>
@@ -231,7 +231,7 @@
     <value>تعديل</value>
   </data>
   <data name="EditRecurringCall" xml:space="preserve">
-    <value>تعديل المكالمة المتكررة</value>
+    <value>تعديل البلاغ المتكرر</value>
   </data>
   <data name="EnableCheckInTimers" xml:space="preserve">
     <value>تفعيل مؤقتات تسجيل الحضور</value>
@@ -249,7 +249,7 @@
     <value>أدخل الإحداثيات بصيغة خط العرض، خط الطول (مثل 39.7392,-104.9903).</value>
   </data>
   <data name="ErrorCreationModeInvalid" xml:space="preserve">
-    <value>اختر من يرسل كل مكالمة.</value>
+    <value>اختر من يرسل كل بلاغ.</value>
   </data>
   <data name="ErrorDaysRequired" xml:space="preserve">
     <value>اختر يومًا واحدًا على الأقل من الأسبوع.</value>
@@ -270,10 +270,10 @@
     <value>كرر كل 1 إلى {1}.</value>
   </data>
   <data name="ErrorLeadTimeInvalid" xml:space="preserve">
-    <value>اختر متى تُنشأ كل مكالمة.</value>
+    <value>حدد متى يُنشأ كل بلاغ.</value>
   </data>
   <data name="ErrorManualAlertInvalid" xml:space="preserve">
-    <value>اختر متى يُنبَّه المرسل.</value>
+    <value>حدد متى يتلقى مأمور العمليات التنبيه.</value>
   </data>
   <data name="ErrorMonthlyDayInvalid" xml:space="preserve">
     <value>اختر يومًا من الشهر من 1 إلى 31.</value>
@@ -312,7 +312,7 @@
     <value>الوحدة، الطابق، الغرفة، المدخل، من يُسأل عنه</value>
   </data>
   <data name="FacilityHelp" xml:space="preserve">
-    <value>تُضاف سطور مكان الاستلام والوجهة إلى ملاحظات كل مكالمة تُنشأ، ليطّلع عليها الطاقم.</value>
+    <value>تُضاف معلومات موقع الاستلام والوجهة إلى ملاحظات كل بلاغ لتظهر للطاقم.</value>
   </data>
   <data name="FacilityName" xml:space="preserve">
     <value>منشأة الاستلام</value>
@@ -333,22 +333,22 @@
     <value>أسبوعيًا</value>
   </data>
   <data name="FromCallNotice" xml:space="preserve">
-    <value>تمت التعبئة من المكالمة {0}. اختر متى تتكرر.</value>
+    <value>استُخدمت بيانات البلاغ {0}. حدد مواعيد تكراره.</value>
   </data>
   <data name="Groups" xml:space="preserve">
     <value>المجموعات</value>
   </data>
   <data name="HeldMessage" xml:space="preserve">
-    <value>تعذّر إرسال أي أحد؛ المكالمة معلقة.</value>
+    <value>تعذّر توجيه البلاغ إلى أي جهة. ما زال معلّقًا.</value>
   </data>
   <data name="HeldTitle" xml:space="preserve">
-    <value>معلقة: {0}</value>
+    <value>بلاغ معلّق: {0}</value>
   </data>
   <data name="IncidentId" xml:space="preserve">
     <value>معرف الحادث</value>
   </data>
   <data name="IncludeScheduledCalls" xml:space="preserve">
-    <value>عرض المكالمات المجدولة</value>
+    <value>عرض البلاغات المجدولة</value>
   </data>
   <data name="IntervalDays" xml:space="preserve">
     <value>يوم/أيام</value>
@@ -360,7 +360,7 @@
     <value>أسبوع/أسابيع</value>
   </data>
   <data name="LeadTime" xml:space="preserve">
-    <value>إنشاء كل مكالمة</value>
+    <value>موعد إنشاء كل بلاغ</value>
   </data>
   <data name="LeadTimeDay" xml:space="preserve">
     <value>قبل يوم واحد</value>
@@ -369,7 +369,7 @@
     <value>قبل {0} أيام</value>
   </data>
   <data name="LeadTimeHelp" xml:space="preserve">
-    <value>المدة التي تُنشأ فيها كل مكالمة قبل موعد إرسالها. تظهر بعدها في المكالمات المجدولة، حيث يمكن تعديلها أو إرسالها مبكرًا أو حذفها بشكل منفرد.</value>
+    <value>حدد المدة بين إنشاء البلاغ وموعد إرساله. سيظهر في البلاغات المجدولة، ويمكن تعديله أو إرساله مبكرًا أو حذفه منفردًا.</value>
   </data>
   <data name="LeadTimeHour" xml:space="preserve">
     <value>قبل ساعة واحدة</value>
@@ -381,25 +381,25 @@
     <value>قبل {0} دقيقة</value>
   </data>
   <data name="LegendCancelled" xml:space="preserve">
-    <value>أُغلقت قبل الإرسال</value>
+    <value>أُغلق قبل الإرسال</value>
   </data>
   <data name="LegendDispatched" xml:space="preserve">
     <value>تم الإرسال</value>
   </data>
   <data name="LegendDue" xml:space="preserve">
-    <value>بانتظار المرسل</value>
+    <value>بانتظار مأمور العمليات</value>
   </data>
   <data name="LegendHeld" xml:space="preserve">
-    <value>معلقة، لا أحد متاح</value>
+    <value>معلّق لعدم توفر جهة مستجيبة</value>
   </data>
   <data name="LegendMissed" xml:space="preserve">
-    <value>فائتة</value>
+    <value>فات موعده</value>
   </data>
   <data name="LegendProjected" xml:space="preserve">
-    <value>متكررة، لم تُنشأ بعد</value>
+    <value>بلاغ متوقع لم يُنشأ بعد</value>
   </data>
   <data name="LegendScheduled" xml:space="preserve">
-    <value>مجدولة</value>
+    <value>مجدول</value>
   </data>
   <data name="LegendSkipped" xml:space="preserve">
     <value>تم التخطي</value>
@@ -408,19 +408,19 @@
     <value>القائمة</value>
   </data>
   <data name="ManualAlert" xml:space="preserve">
-    <value>تنبيه المرسل</value>
+    <value>تنبيه مأمور العمليات</value>
   </data>
   <data name="ManualAlertAtTime" xml:space="preserve">
     <value>عند حلول الموعد</value>
   </data>
   <data name="ManualAlertHelp" xml:space="preserve">
-    <value>متى يُبلَّغ المرسل بأن وقت إرسال المكالمة قد حان. يظهر تحت "يحتاج إلى انتباه" في المكالمات المتكررة وفي تطبيق الإرسال حتى يرسلها أحد أو يتخطاها.</value>
+    <value>حدد متى يتلقى مأمور العمليات تنبيهًا بموعد الإرسال. يظهر البلاغ ضمن «يحتاج إلى انتباه» وفي تطبيق غرفة العمليات حتى يُرسل أو يُتخطّى.</value>
   </data>
   <data name="MapPage" xml:space="preserve">
     <value>صفحة الخريطة</value>
   </data>
   <data name="MissedHelp" xml:space="preserve">
-    <value>مضى موعدها ولم تُنشأ أي مكالمة. أرسلها الآن أو تخطها.</value>
+    <value>فات الموعد دون إنشاء البلاغ. أرسله الآن أو تخطّه.</value>
   </data>
   <data name="MissedTitle" xml:space="preserve">
     <value>فائتة: {0}</value>
@@ -429,7 +429,7 @@
     <value>تُرسل تلقائيًا</value>
   </data>
   <data name="ModeDispatcherShort" xml:space="preserve">
-    <value>يرسلها المرسل</value>
+    <value>يرسله مأمور العمليات</value>
   </data>
   <data name="MonthlyDayHelp" xml:space="preserve">
     <value>في شهر لا يحتوي على ذلك اليوم، يعمل في آخر يوم.</value>
@@ -447,13 +447,13 @@
     <value>الاسم</value>
   </data>
   <data name="NameHelp" xml:space="preserve">
-    <value>تحمل كل مكالمة تُنشأ هذا الاسم.</value>
+    <value>يُستخدم هذا الاسم لكل بلاغ ينشئه الجدول.</value>
   </data>
   <data name="Nature" xml:space="preserve">
-    <value>طبيعة المكالمة</value>
+    <value>طبيعة البلاغ</value>
   </data>
   <data name="NewRecurringCall" xml:space="preserve">
-    <value>مكالمة متكررة جديدة</value>
+    <value>بلاغ متكرر جديد</value>
   </data>
   <data name="NextDispatch" xml:space="preserve">
     <value>الإرسال التالي</value>
@@ -471,7 +471,7 @@
     <value>لا يوجد شيء مجدول.</value>
   </data>
   <data name="NoRecurringCalls" xml:space="preserve">
-    <value>لا توجد مكالمات متكررة بعد.</value>
+    <value>لا توجد بلاغات متكررة بعد.</value>
   </data>
   <data name="None" xml:space="preserve">
     <value>لا شيء</value>
@@ -486,16 +486,16 @@
     <value>{0} بحاجة إلى انتباه</value>
   </data>
   <data name="PageIntro" xml:space="preserve">
-    <value>تُرسل المكالمة المتكررة وفق جدول زمني، مثل عمليات النقل بين المنشآت كل ثلاثاء وخميس في الساعة 08:00 و13:00 و19:00. تُنشأ كل مكالمة قبل موعد إرسالها وتظهر في المكالمات المجدولة، حيث يمكن تعديلها أو إرسالها مبكرًا أو حذفها مثل أي مكالمة أخرى.</value>
+    <value>حدّد جدولًا للبلاغات المتكررة، مثل النقل بين المنشآت كل ثلاثاء وخميس الساعة 08:00 و13:00. يظهر كل بلاغ بعد إنشائه في قائمة البلاغات المجدولة، ويمكن تعديله أو إرساله مبكرًا أو حذفه.</value>
   </data>
   <data name="PageTitle" xml:space="preserve">
-    <value>المكالمات المتكررة</value>
+    <value>البلاغات المتكررة</value>
   </data>
   <data name="Pause" xml:space="preserve">
     <value>إيقاف مؤقت</value>
   </data>
   <data name="PauseDeleteUpcoming" xml:space="preserve">
-    <value>احذف أيضًا المكالمات التي أنشأها ولم تُرسل بعد</value>
+    <value>حذف البلاغات التي أُنشئت مسبقًا ولم تُرسَل بعد</value>
   </data>
   <data name="PauseHelp" xml:space="preserve">
     <value>لا يُنشأ أو يُنبَّه أي شيء أثناء الإيقاف. يُحتفظ بالجدول وإعداداته وسجله.</value>
@@ -507,7 +507,7 @@
     <value>إيقاف مؤقت:</value>
   </data>
   <data name="PausedMessage" xml:space="preserve">
-    <value>تم إيقاف المكالمة المتكررة مؤقتًا. لن تُنشأ أي مكالمات حتى يتم استئنافها.</value>
+    <value>أُوقف تكرار البلاغ مؤقتًا. سيُستأنف إنشاء البلاغات عند إعادة التفعيل.</value>
   </data>
   <data name="PausedUntil" xml:space="preserve">
     <value>حتى {0}</value>
@@ -519,10 +519,10 @@
     <value>الأولوية</value>
   </data>
   <data name="ProjectedHelp" xml:space="preserve">
-    <value>لم تُنشأ مكالمتها بعد. أرسلها الآن، أو تخطَّ هذه، أو أنشئ مكالمتها الآن لتعديلها بشكل منفرد.</value>
+    <value>لم يُنشأ بلاغ هذا الموعد بعد. انتظر موعده أو أنشئه الآن أو تخطّه ثم استعد الموعد لاحقًا.</value>
   </data>
   <data name="ReadOnlyHelp" xml:space="preserve">
-    <value>لم تُنشأ مكالمتها بعد. يمكن فقط للأعضاء الذين يستطيعون إنشاء المكالمات إرسالها أو تخطيها أو إنشاؤها.</value>
+    <value>يتطلب إرسال هذه البلاغات أو تخطّيها أو إنشاؤها صلاحية إنشاء البلاغات.</value>
   </data>
   <data name="ReferenceId" xml:space="preserve">
     <value>المعرف المرجعي</value>
@@ -534,13 +534,13 @@
     <value>تكرار</value>
   </data>
   <data name="RepeatCallHelp" xml:space="preserve">
-    <value>إنشاء مكالمة متكررة من هذه المكالمة</value>
+    <value>إنشاء بلاغ متكرر من هذا البلاغ</value>
   </data>
   <data name="Repeats" xml:space="preserve">
     <value>التكرار</value>
   </data>
   <data name="ReplaceUpcoming" xml:space="preserve">
-    <value>استبدال {0} من المكالمات القادمة التي أُنشئت مسبقًا</value>
+    <value>استبدال {0} من البلاغات القادمة التي أُنشئت مسبقًا</value>
   </data>
   <data name="ReplaceUpcomingHelp" xml:space="preserve">
     <value>تُحذف ويُعاد إنشاؤها بهذه التفاصيل، لذا تُفقد التغييرات التي أُجريت عليها بشكل منفرد. أزل التحديد لتركها كما هي.</value>
@@ -558,7 +558,7 @@
     <value>اتركه فارغًا ليبقى متوقفًا حتى يستأنفه أحد.</value>
   </data>
   <data name="ResumedMessage" xml:space="preserve">
-    <value>تم استئناف المكالمة المتكررة.</value>
+    <value>استُؤنف تكرار البلاغ.</value>
   </data>
   <data name="Roles" xml:space="preserve">
     <value>الأدوار</value>
@@ -570,13 +570,13 @@
     <value>حفظ</value>
   </data>
   <data name="SavedCreatedMessage" xml:space="preserve">
-    <value>تم إنشاء {0} من المكالمات القادمة وهي في المكالمات المجدولة.</value>
+    <value>أُضيف {0} من البلاغات القادمة إلى قائمة البلاغات المجدولة.</value>
   </data>
   <data name="SavedMessage" xml:space="preserve">
-    <value>تم حفظ المكالمة المتكررة.</value>
+    <value>حُفظ البلاغ المتكرر.</value>
   </data>
   <data name="SavedReplacedMessage" xml:space="preserve">
-    <value>تم استبدال {0} من المكالمات التي أُنشئت مسبقًا.</value>
+    <value>استُبدل {0} من البلاغات المنشأة مسبقًا.</value>
   </data>
   <data name="Schedule" xml:space="preserve">
     <value>الجدول</value>
@@ -597,7 +597,7 @@
     <value>من يتم تنبيهه</value>
   </data>
   <data name="SectionCall" xml:space="preserve">
-    <value>تفاصيل المكالمة</value>
+    <value>تفاصيل البلاغ</value>
   </data>
   <data name="SectionDispatch" xml:space="preserve">
     <value>من يتم إرساله</value>
@@ -615,13 +615,13 @@
     <value>أرسل الآن</value>
   </data>
   <data name="SentMessage" xml:space="preserve">
-    <value>تم إرسال المكالمة.</value>
+    <value>أُرسل البلاغ.</value>
   </data>
   <data name="SkipOccurrence" xml:space="preserve">
     <value>تخطي هذه</value>
   </data>
   <data name="SkippedHelp" xml:space="preserve">
-    <value>تم تخطي هذه ولن تُنشأ أي مكالمة. استعدها لإنشاء مكالمتها مرة أخرى.</value>
+    <value>تم تخطّي هذا الموعد. استعده لإنشاء بلاغه.</value>
   </data>
   <data name="SkippedTitle" xml:space="preserve">
     <value>تم التخطي: {0}</value>
@@ -672,7 +672,7 @@
     <value>أوقات الإرسال</value>
   </data>
   <data name="TimesHelp" xml:space="preserve">
-    <value>وقت القسم ({0}). أضف وقتًا لكل مكالمة في اليوم، مثل 08:00 و13:00 و19:00.</value>
+    <value>توقيت الإدارة ({0}). أضف موعدًا لكل بلاغ في اليوم، مثل 08:00 و13:00.</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>النوع</value>
@@ -684,7 +684,7 @@
     <value>استخدم أيضًا بطاقة التشغيل المطابقة</value>
   </data>
   <data name="UseRunCardHelp" xml:space="preserve">
-    <value>عند إرسال المكالمة، أضف موارد بطاقة التشغيل المطابقة لنوعها وأولويتها وموقعها، حتى لو لم تكن تلك البطاقة ترسل تلقائيًا.</value>
+    <value>عند إرسال البلاغ، أضف الموارد التي تحددها خطة الاستجابة حسب النوع والأولوية والموقع، حتى لو لم تكن الخطة ترسل تلقائيًا.</value>
   </data>
   <data name="WeekFirst" xml:space="preserve">
     <value>الأول</value>

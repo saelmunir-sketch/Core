@@ -925,4 +925,10 @@
   <data name="PeerSupportTeamTerm" xml:space="preserve">
     <value>Peer support team</value>
   </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
 </root>

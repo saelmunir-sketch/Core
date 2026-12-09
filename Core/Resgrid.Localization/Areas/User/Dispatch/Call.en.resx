@@ -1196,4 +1196,7 @@
   <data name="EscalateNoResources" xml:space="preserve">
     <value>The run card has no additional resources for the next alarm level.</value>
   </data>
+  <data name="NoCallNotes" xml:space="preserve">
+    <value>No notes for this call.</value>
+  </data>
 </root>

@@ -45,7 +45,7 @@
 	</div>
 	<div class="col-sm-8">
 		@* In reading order; css/app-header.css gives each heading button its own colour by position. *@
-		<div class="btn-group top-page-buttons" style="float:right;padding-right:15px;">
+		<div class="btn-group top-page-buttons" style="float:inline-end;padding-inline-end:15px;">
 			<a title="@legendStrings["LegendIntro"]" class="btn btn-default" asp-controller="Mapping" asp-action="Legend" asp-route-area="User">@legendStrings["LegendPageTitle"]</a>
 			@if (ClaimsAuthorizationHelper.CanViewCalls())
 			{

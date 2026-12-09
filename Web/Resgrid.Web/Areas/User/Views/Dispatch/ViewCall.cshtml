@@ -287,7 +287,7 @@
                         <div class="col-lg-5">
                             <dl class="dl-horizontal">
                                 <dt>@commonLocalizer["Number"]:</dt>
-                                <dd>@Model.Call.Number</dd>
+                                <dd><bdi dir="ltr">@Model.Call.Number</bdi></dd>
                                 <dt>@commonLocalizer["Type"]:</dt>
                                 <dd>
                                     @if (!String.IsNullOrWhiteSpace(Model.Call.Type))
@@ -361,12 +361,12 @@
                         <div class="col-lg-7" id="cluster_info">
                             <dl class="dl-horizontal">
                                 <dt>@localizer["IncidentIdLabel"]:</dt>
-                                <dd><span data-adp-field="calls.incidentnumber">@Model.Call.IncidentNumber</span></dd>
+                                <dd><span dir="ltr" style="unicode-bidi:isolate" data-adp-field="calls.incidentnumber">@Model.Call.IncidentNumber</span></dd>
                                 @* An emailed call's external identifier is the CAD's call ID, the key CAD email updates match on (cad-email-call-updates-plan.md §6). *@
                                 <dt>@(Model.Call.CallSource == (int)CallSources.EmailImport ? cadUpdatesLocalizer["CadCallIdLabel"] : localizer["CallIdentifierLabel"]):</dt>
                                 <dd><span data-adp-field="calls.externalidentifier">@Model.Call.ExternalIdentifier</span></dd>
                                 <dt>@localizer["ReferenceIdLabel"]:</dt>
-                                <dd><span data-adp-field="calls.referencenumber">@Model.Call.ReferenceNumber</span></dd>
+                                <dd><span dir="ltr" style="unicode-bidi:isolate" data-adp-field="calls.referencenumber">@Model.Call.ReferenceNumber</span></dd>
                                 @if (!string.IsNullOrWhiteSpace(Model.Call.SubjectIdentifiers))
                                 {
                                     <dt>@localizer["SubjectIdentifiersLabel"]:</dt>
@@ -513,7 +513,7 @@
                                                                 if (Model.Call.HasUnitBeenDispatched(unit.UnitId))
                                                                 {
                                                                     <tr>
-                                                                        <td>@TypeIconHtml.Image(Model.UnitTypes, unit.Type)@unit.Name <span class="label label-info" data-unit-eta="@unit.UnitId" style="display:none;margin-left:6px;"></span>@await Html.PartialAsync("_ViewCallResourceRelease", (Model, "unit", unit.UnitId.ToString(), unit.Name))</td>
+                                                                        <td>@TypeIconHtml.Image(Model.UnitTypes, unit.Type)@unit.Name <span class="label label-info" data-unit-eta="@unit.UnitId" style="display:none;margin-inline-start:6px;"></span>@await Html.PartialAsync("_ViewCallResourceRelease", (Model, "unit", unit.UnitId.ToString(), unit.Name))</td>
                                                                         <td>@unit.Type</td>
                                                                     </tr>
                                                                 }
@@ -576,7 +576,7 @@
                                                                 if (Model.Call.HasUnitBeenDispatched(unit.UnitId))
                                                                 {
                                                                     <tr>
-                                                                        <td>@TypeIconHtml.Image(Model.UnitTypes, unit.Type)@unit.Name <span class="label label-info" data-unit-eta="@unit.UnitId" style="display:none;margin-left:6px;"></span>@await Html.PartialAsync("_ViewCallResourceRelease", (Model, "unit", unit.UnitId.ToString(), unit.Name))</td>
+                                                                        <td>@TypeIconHtml.Image(Model.UnitTypes, unit.Type)@unit.Name <span class="label label-info" data-unit-eta="@unit.UnitId" style="display:none;margin-inline-start:6px;"></span>@await Html.PartialAsync("_ViewCallResourceRelease", (Model, "unit", unit.UnitId.ToString(), unit.Name))</td>
                                                                         <td>@unit.Type</td>
                                                                     </tr>
                                                                 }
@@ -615,7 +615,7 @@
                                                         <th>@commonLocalizer["Timestamp"]</th>
                                                         <th>@commonLocalizer["Status"]</th>
                                                         <th>@commonLocalizer["Name"]</th>
-                                                        <th>@commonLocalizer["Group"]</th>
+                                                        <th>@localizer["Group"]</th>
                                                         <th>@commonLocalizer["Note"]</th>
                                                     </tr>
                                                 </thead>
@@ -689,7 +689,7 @@
                                                         <th>@commonLocalizer["Timestamp"]</th>
                                                         <th>@commonLocalizer["Status"]</th>
                                                         <th>@commonLocalizer["Name"]</th>
-                                                        <th>@commonLocalizer["Group"]</th>
+                                                        <th>@localizer["Group"]</th>
                                                         <th>@commonLocalizer["Note"]</th>
                                                     </tr>
                                                 </thead>
@@ -765,7 +765,7 @@
                                                                 }
                                                                 else if (file.CallAttachmentType == 3)
                                                                 {
-                                                                    <span>@commonLocalizer["File"]</span>
+                                                                    <span>@localizer["File"]</span>
                                                                 }
                                                                 else if (file.CallAttachmentType == 4)
                                                                 {

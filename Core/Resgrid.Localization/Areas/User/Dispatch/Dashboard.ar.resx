@@ -64,16 +64,16 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="ActiveCallsHeader" xml:space="preserve">
-    <value>الطلبات النشطة</value>
+    <value>البلاغات النشطة</value>
   </data>
   <data name="ArchivedCalls" xml:space="preserve">
-    <value>الطلبات المؤرشفة</value>
+    <value>البلاغات المؤرشفة</value>
   </data>
   <data name="NewCall" xml:space="preserve">
-    <value>طلب جديد</value>
+    <value>بلاغ جديد</value>
   </data>
   <data name="NewCallHelp" xml:space="preserve">
-    <value>إضافة طلب جديد</value>
+    <value>إضافة بلاغ جديد</value>
   </data>
   <data name="UnitStatusesHeader" xml:space="preserve">
     <value>حالات الوحدات</value>
@@ -86,5 +86,14 @@
   </data>
   <data name="ScheduledCallsHeader" xml:space="preserve">
     <value>البلاغات المجدولة</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>اليوم</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>شهر</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>قائمة</value>
   </data>
 </root>

@@ -108,12 +108,13 @@ var resgrid;
                 calendarInstance = new FullCalendar.Calendar(calendarEl, {
                     initialView: 'timeGridWeek',
                     headerToolbar: {
-                        left: 'prev,next today',
+                        start: 'prev,next today',
                         center: 'title',
-                        right: 'dayGridMonth,timeGridWeek,timeGridDay,listWeek'
+                        end: 'dayGridMonth,timeGridWeek,timeGridDay,listWeek'
                     },
                     height: 'auto',
-                    // Dates and headings in the page's language (button labels stay English: no FullCalendar locale bundles are shipped).
+                    direction: document.documentElement.dir || 'ltr',
+                    buttonText: text.buttonText,
                     locale: text.locale || undefined,
                     nowIndicator: true,
                     navLinks: true,

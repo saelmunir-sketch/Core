@@ -8,11 +8,12 @@
 @model Resgrid.Web.Areas.User.Models.Dispatch.CallExportView
 @{
     Layout = null;
+    var uiCulture = System.Globalization.CultureInfo.CurrentUICulture;
 }
 
 <!DOCTYPE html>
 
-<html lang="@System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName">
+<html lang="@uiCulture.Name" dir="@(uiCulture.TextInfo.IsRightToLeft ? "rtl" : "ltr")">
 <head>
     <title>@localizer["CallExportHeader"]</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -28,10 +29,12 @@
 
 
     <style>
+        html[dir="rtl"] .row > .col-xs-6 { float: right; }
+
         .table th, .table td {
             padding: 8px !important;
             line-height: 20px !important;
-            text-align: left !important;
+            text-align: start !important;
             vertical-align: top !important;
         }
     </style>
@@ -49,10 +52,10 @@
 <body>
     <div id="runLog" class="container">
         <div class="row">
-            <div class="col-xs-6" style="text-align: left;">
+            <div class="col-xs-6" style="text-align: start;">
                 <img src="@Url.Content("~/images/Resgrid_JustText_small.png")" title="Resgrid" alt="Resgrid" style="margin-top: 10px; margin-bottom: 5px;">
             </div>
-            <div class="col-xs-6" style="text-align: right;">
+            <div class="col-xs-6" style="text-align: end;">
                 <h3 style="margin-top: 10px;">@localizer["CallExportHeader"]</h3>
             </div>
         </div>
@@ -67,7 +70,7 @@
                             </td>
                             <td>
                                 <strong><small>@localizer["CallNumberLabel"]</small></strong>
-                                <span style="display: block;">@Model.Call.Number</span>
+                                <span style="display: block;"><bdi dir="ltr">@Model.Call.Number</bdi></span>
                             </td>
                             <td>
                                 <table>
@@ -77,7 +80,7 @@
 
                                             @if (!String.IsNullOrWhiteSpace(Model.Call.IncidentNumber))
                                             {
-                                                <span style="display: block;">@Model.Call.IncidentNumber</span>
+                                                <span style="display: block;"><bdi dir="ltr">@Model.Call.IncidentNumber</bdi></span>
                                             }
                                             else
                                             {
@@ -101,7 +104,7 @@
 
                                             @if (!String.IsNullOrWhiteSpace(Model.Call.ReferenceNumber))
                                             {
-                                                <span style="display: block;">@Model.Call.ReferenceNumber</span>
+                                                <span style="display: block;"><bdi dir="ltr">@Model.Call.ReferenceNumber</bdi></span>
                                             }
                                             else
                                             {
@@ -241,7 +244,7 @@
                                 </td>
                                 <td colspan="1">
                                     <strong><small>@localizer["GPSLabel"]</small></strong>
-                                    <span style="font-size: 10px; display: block;">@Model.Call.GeoLocationData</span>
+                                    <span style="font-size: 10px; display: block;"><bdi dir="ltr">@Model.Call.GeoLocationData</bdi></span>
                                 </td>
                             }
                             else
@@ -484,7 +487,7 @@
                 <table class="table table-condensed table-bordered">
                     <thead>
                         <tr>
-                            <th>@commonLocalizer["Unit"]</th>
+                            <th>@commonLocalizer["TermUnit"]</th>
                             <th>@commonLocalizer["Event"]</th>
                             <th>@commonLocalizer["Timestamp"]</th>
                             <th>@commonLocalizer["Note"]</th>
@@ -716,7 +719,7 @@
         </div>
 
         <div class="row">
-            <div class="col-xs-12" style="text-align: right;">
+            <div class="col-xs-12" style="text-align: end;">
                 @DateTime.UtcNow.TimeConverterToString(Model.Department)
             </div>
         </div>

@@ -35,9 +35,9 @@ var resgrid;
                 if (startMs == null || endMs == null || endMs <= data.FromMs || startMs >= data.ToMs) {
                     return '';
                 }
-                var left = pct(startMs);
-                var width = Math.max(0.3, pct(endMs) - left);
-                return '<div class="desk-bar ' + css + '" style="left:' + left.toFixed(3) + '%;width:' + width.toFixed(3) + '%;' + (extraStyle || '') + '"' +
+                var startPercent = pct(startMs);
+                var width = Math.max(0.3, pct(endMs) - startPercent);
+                return '<div class="desk-bar ' + css + '" style="inset-inline-start:' + startPercent.toFixed(3) + '%;width:' + width.toFixed(3) + '%;' + (extraStyle || '') + '"' +
                     ' title="' + esc(title || text || '') + '"' + (attrs || '') + '>' + esc(text || '') + '</div>';
             }
 
@@ -71,7 +71,7 @@ var resgrid;
 
             function gridlines() {
                 return $.map(data.Ticks || [], function (tick) {
-                    return '<div class="desk-timeline-gridline" style="left:' + pct(tick.Ms).toFixed(3) + '%;"></div>';
+                    return '<div class="desk-timeline-gridline" style="inset-inline-start:' + pct(tick.Ms).toFixed(3) + '%;"></div>';
                 }).join('');
             }
 
@@ -80,7 +80,7 @@ var resgrid;
                 if (current < data.FromMs || current > data.ToMs) {
                     return '';
                 }
-                return '<div class="desk-timeline-now" style="left:' + pct(current).toFixed(3) + '%;"></div>';
+                return '<div class="desk-timeline-now" style="inset-inline-start:' + pct(current).toFixed(3) + '%;"></div>';
             }
 
             function rowHtml(row) {
@@ -93,7 +93,7 @@ var resgrid;
                     var css = 'desk-bar-duty' + (d.IsPending ? ' desk-bar-pending' : '');
                     var text = d.IsPending ? d.ShiftName + ' (' + t('PendingApprovalBadge') + ')' : d.ShiftName;
                     // The server only sends a #rgb / #rrggbb shift colour.
-                    var color = d.Color && /^#[0-9a-fA-F]{3,8}$/.test(d.Color) ? 'border-left:4px solid ' + d.Color + ';' : '';
+                    var color = d.Color && /^#[0-9a-fA-F]{3,8}$/.test(d.Color) ? 'border-inline-start:4px solid ' + d.Color + ';' : '';
                     track += bar(css, d.StartMs, d.EndMs, text, d.Label, '', color);
                 });
                 $.each(row.Breaks || [], function (i, b) {
@@ -141,7 +141,7 @@ var resgrid;
                 });
 
                 var axis = $.map(data.Ticks || [], function (tick) {
-                    return '<div class="desk-timeline-tick" style="left:' + pct(tick.Ms).toFixed(3) + '%;">' + esc(tick.Label) + '</div>';
+                    return '<div class="desk-timeline-tick" style="inset-inline-start:' + pct(tick.Ms).toFixed(3) + '%;">' + esc(tick.Label) + '</div>';
                 }).join('');
 
                 var html = '<div class="desk-timeline-inner">' +

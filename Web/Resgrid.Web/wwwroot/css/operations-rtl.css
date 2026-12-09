@@ -1,0 +1,25 @@
+/* Bootstrap 3 uses physical alignment for form labels and table headers. */
+html[dir="rtl"] th {
+    text-align: start;
+}
+
+html[dir="rtl"] .dispatch-step-arrow {
+    transform: scaleX(-1);
+}
+
+@media (min-width: 768px) {
+    html[dir="rtl"] .dispatch-form .control-label {
+        text-align: end;
+    }
+
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-2,
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-4,
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-10 {
+        float: right;
+    }
+
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-offset-2 {
+        margin-left: 0;
+        margin-right: 16.66666667%;
+    }
+}
