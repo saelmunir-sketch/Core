@@ -1,3 +1,21 @@
+@media screen and (min-width: 769px) {
+    html[dir="rtl"] nav.module-navigation {
+        right: 0;
+        left: auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    html[dir="rtl"] body.body-small.mini-navbar #wrapper > nav.module-navigation {
+        right: 0;
+        left: auto;
+    }
+
+    html[dir="rtl"] body.body-small.mini-navbar #wrapper > #page-wrapper {
+        margin-inline: 0;
+    }
+}
+
 /* Bootstrap 3 uses physical alignment for form labels and table headers. */
 html[dir="rtl"] th {
     text-align: start;
