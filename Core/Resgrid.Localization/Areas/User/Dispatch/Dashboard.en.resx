@@ -141,4 +141,13 @@
   <data name="ScheduledCallsHeader" xml:space="preserve">
     <value>Scheduled Calls</value>
   </data>
+  <data name="Today" xml:space="preserve">
+    <value>Today</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>List</value>
+  </data>
 </root>

@@ -108,10 +108,10 @@
   <data name="ProtocolsLabel" xml:space="preserve"><value>البروتوكولات</value></data>
   <data name="ProtocolText" xml:space="preserve"><value>نص البروتوكول</value></data>
   <data name="NotifyCancelledHelp" xml:space="preserve">
-    <value>If checked, entities removed from the dispatch list will receive a cancellation notification for this call.</value>
+    <value>عند تفعيل هذا الخيار، يصل إشعار إلغاء إلى الأفراد والوحدات والجهات التي أُزيلت من قائمة الاستجابة لهذا البلاغ.</value>
   </data>
   <data name="NotifyCancelledLabel" xml:space="preserve">
-    <value>Notify Cancelled</value>
+    <value>إشعار المستبعدين من البلاغ</value>
   </data>
   <data name="RedispatchCallHelp" xml:space="preserve"><value>إذا أردت إعادة بث هذا البلاغ حدد هذا المربع. سيُرسَل البلاغ إلى جميع المستخدمين المحددين بغض النظر عن مشاركتهم في الإرسال الأول أم لا.</value></data>
   <data name="RedispatchCallLabel" xml:space="preserve"><value>إعادة الإرسال</value></data>
@@ -219,7 +219,7 @@
   <data name="VideoFeedWebCam" xml:space="preserve"><value>كاميرا ويب</value></data>
   <data name="VideoFeedOther" xml:space="preserve"><value>أخرى</value></data>
   <data name="ConfirmDeleteVideoFeed" xml:space="preserve"><value>هل أنت متأكد من رغبتك في حذف بث الفيديو هذا؟</value></data>
-  <data name="NoVideoFeeds" xml:space="preserve"><value>لم تتم إضافة أي بث فيديو لهذه المكالمة.</value></data>
+  <data name="NoVideoFeeds" xml:space="preserve"><value>لم يُضف أي بث فيديو لهذا البلاغ.</value></data>
   <data name="Additional" xml:space="preserve"><value>إضافي</value></data>
   <data name="AllOfGroupDispatched" xml:space="preserve"><value>تم إيفاد جميع {0}</value></data>
   <data name="ReleaseUnit" xml:space="preserve"><value>تحرير</value></data>
@@ -445,28 +445,28 @@
     <value>يشمل {0} ث للانطلاق</value>
   </data>
   <data name="PendingCallsHeader" xml:space="preserve">
-    <value>المكالمات المعلقة</value>
+    <value>البلاغات المعلّقة</value>
   </data>
   <data name="PendingCallsDescription" xml:space="preserve">
-    <value>مكالمات محفوظة لم يتم إرسالها بعد. لم يتم إخطار أي شخص. افتح المكالمة لاختيار من سترسل إليه، ثم أرسلها.</value>
+    <value>بلاغات محفوظة لم يُخطَر بها أحد بعد. افتح البلاغ وحدد من سيستجيب له، ثم أرسله.</value>
   </data>
   <data name="ViewAllPendingCalls" xml:space="preserve">
     <value>عرض الكل</value>
   </data>
   <data name="NoPendingCalls" xml:space="preserve">
-    <value>لا توجد مكالمات بانتظار الإرسال.</value>
+    <value>لا توجد بلاغات بانتظار الإرسال.</value>
   </data>
   <data name="SaveAsPending" xml:space="preserve">
-    <value>حفظ كمعلّقة (عدم الإرسال الآن)</value>
+    <value>حفظ كبلاغ معلّق</value>
   </data>
   <data name="SaveAsPendingHelp" xml:space="preserve">
-    <value>تنتقل المكالمة إلى المكالمات المعلقة دون إخطار أي شخص. يتولاها المرسِل ويختار من سترسل إليه ثم يرسلها.</value>
+    <value>يُحفظ البلاغ في قائمة البلاغات المعلّقة دون إخطار أحد. يحدد مأمور العمليات الجهات المستجيبة ثم يرسله.</value>
   </data>
   <data name="PendingCallBanner" xml:space="preserve">
-    <value>معلّقة: لم يتم إرسال هذه المكالمة ولم يتم إخطار أي شخص.</value>
+    <value>بلاغ معلّق. لم يُرسَل ولم يُخطَر به أحد.</value>
   </data>
   <data name="ScheduledCallBanner" xml:space="preserve">
-    <value>مجدولة: لم يتم إرسال هذه المكالمة بعد. سترسل في وقتها المجدول، أو الآن عبر «إرسال الآن».</value>
+    <value>بلاغ مجدول. سيُرسَل في موعده المحدد، ويمكنك إرساله مبكرًا باختيار «إرسال الآن».</value>
   </data>
   <data name="DispatchNow" xml:space="preserve">
     <value>إرسال الآن</value>
@@ -475,19 +475,19 @@
     <value>حفظ وإرسال الآن</value>
   </data>
   <data name="DispatchNowConfirm" xml:space="preserve">
-    <value>هل تريد إرسال هذه المكالمة الآن إلى كل من في قائمة الإرسال؟</value>
+    <value>هل تريد إرسال هذا البلاغ الآن إلى جميع الجهات المدرجة في قائمة الاستجابة؟</value>
   </data>
   <data name="DispatchNowSucceeded" xml:space="preserve">
-    <value>تم إرسال المكالمة.</value>
+    <value>أُرسل البلاغ.</value>
   </data>
   <data name="DispatchNowNoRecipients" xml:space="preserve">
-    <value>اختر من سترسل إليه هذه المكالمة (أفراد أو مجموعات أو أدوار أو وحدات) قبل إرسالها.</value>
+    <value>قبل إرسال البلاغ، اختر الأفراد أو المجموعات أو الأدوار أو الوحدات التي ستستجيب له.</value>
   </data>
   <data name="DispatchNowNotWaiting" xml:space="preserve">
-    <value>هذه المكالمة ليست بانتظار الإرسال.</value>
+    <value>هذا البلاغ ليس بانتظار الإرسال.</value>
   </data>
   <data name="DispatchNowQueueFailed" xml:space="preserve">
-    <value>تعذر وضع الإرسال في قائمة الانتظار. لا تزال المكالمة بانتظار الإرسال؛ حاول مرة أخرى.</value>
+    <value>تعذّرت إضافة البلاغ إلى قائمة الإرسال. ما زال بانتظار الإرسال. حاول مرة أخرى.</value>
   </data>
   <data name="Received" xml:space="preserve">
     <value>وقت الاستلام</value>
@@ -496,25 +496,25 @@
     <value>العنوان</value>
   </data>
   <data name="StateFounded" xml:space="preserve">
-    <value>مؤكدة</value>
+    <value>مؤكّد</value>
   </data>
   <data name="StateMinor" xml:space="preserve">
-    <value>بسيطة</value>
+    <value>بسيط</value>
   </data>
   <data name="StateTransferred" xml:space="preserve">
-    <value>محوّلة</value>
+    <value>محوّل</value>
   </data>
   <data name="StateFalseAlarm" xml:space="preserve">
     <value>إنذار كاذب</value>
   </data>
   <data name="StatePending" xml:space="preserve">
-    <value>معلّقة</value>
+    <value>معلّق</value>
   </data>
   <data name="CloseBlockedByIncidentCommand" xml:space="preserve">
-    <value>لهذه المكالمة قيادة حادث نشطة. أغلق قيادة الحادث أولاً، ثم أغلق المكالمة.</value>
+    <value>لهذا البلاغ قيادة حادث نشطة. أغلق قيادة الحادث أولًا، ثم أغلق البلاغ.</value>
   </data>
   <data name="SendNotificationHelp" xml:space="preserve">
-    <value>يُبلغ كل من أُرسل إلى المكالمة ووحداتها وفريق قيادة الحادث بأن المكالمة أُغلقت. لا تُرفق ملاحظات الإغلاق.</value>
+    <value>يصل إشعار الإغلاق إلى الأفراد والوحدات المكلّفين بالبلاغ وفريق قيادة الحادث. لا يتضمن الإشعار ملاحظات الإغلاق.</value>
   </data>
   <data name="NewCallFieldRequired" xml:space="preserve">
     <value>الحقل {0} مطلوب في هذه الإدارة.</value>
@@ -725,5 +725,8 @@
   </data>
   <data name="EscalateNoResources" xml:space="preserve">
     <value>لا تتضمن خطة الاستجابة موارد إضافية للإنذار التالي.</value>
+  </data>
+  <data name="NoCallNotes" xml:space="preserve">
+    <value>لا توجد ملاحظات لهذا البلاغ.</value>
   </data>
 </root>

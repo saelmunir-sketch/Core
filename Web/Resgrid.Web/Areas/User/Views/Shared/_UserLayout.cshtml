@@ -5,6 +5,7 @@
 @inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Antiforgery
 @{
     // ViewData["Title"] also supplies module headings; normalize only the browser title.
+    var uiCulture = System.Globalization.CultureInfo.CurrentUICulture;
     var documentTitle = ViewData["Title"]?.ToString() ?? string.Empty;
     if (!documentTitle.StartsWith("Resgrid | ", StringComparison.Ordinal))
     {
@@ -12,7 +13,7 @@
     }
 }
 <!DOCTYPE html>
-<html>
+<html lang="@uiCulture.Name" dir="@(uiCulture.TextInfo.IsRightToLeft ? "rtl" : "ltr")">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -28,6 +29,10 @@
           asp-fallback-test-value="absolute" />
 
     <link rel="stylesheet" href="/css/int-bundle.css" />
+    @if (uiCulture.TextInfo.IsRightToLeft)
+    {
+        <link rel="stylesheet" href="~/css/operations-rtl.css" asp-append-version="true" />
+    }
     <link rel="stylesheet" href="~/css/admin-assist-guidance.css" asp-append-version="true" />
 
 	<link rel="stylesheet" href="~/js/ng/react-elements.css" asp-append-version="true" />
@@ -90,7 +95,7 @@
         </script>
     }
 </head>
-<body>
+<body class="@(uiCulture.TextInfo.IsRightToLeft ? "rtls" : null)">
     <!-- Wrapper-->
     <div id="wrapper" class="md-skin">
 

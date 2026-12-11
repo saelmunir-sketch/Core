@@ -34,7 +34,7 @@
 		</ol>
 	</div>
 	<div class="col-sm-6">
-		<div class="btn-group top-page-buttons" style="float:right;padding-right:15px;">
+		<div class="btn-group top-page-buttons" style="float:inline-end;padding-inline-end:15px;">
 			<a class="btn btn-primary top-button" asp-controller="DispatcherDesk" asp-action="Breaks" asp-route-area="User">@desk["BreaksTitle"]</a>
 			<a class="btn btn-success top-button" asp-controller="Shifts" asp-action="OnDuty" asp-route-area="User">@shiftsLocalizer["OnDutyButton"]</a>
 			@if (Model.CanSupervise || Model.IsAdmin)

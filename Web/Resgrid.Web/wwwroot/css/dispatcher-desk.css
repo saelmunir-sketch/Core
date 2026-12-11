@@ -21,11 +21,11 @@
 
 .desk-table .desk-actions {
     white-space: nowrap;
-    text-align: right;
+    text-align: end;
 }
 
 .desk-table .desk-actions .btn {
-    margin-left: 2px;
+    margin-inline-start: 2px;
 }
 
 .desk-preview {
@@ -62,7 +62,7 @@
     min-width: 1px;
     position: relative;
     background-color: #f3f3f4;
-    border-right: 1px solid rgba(255, 255, 255, 0.5);
+    border-inline-end: 1px solid rgba(255, 255, 255, 0.5);
 }
 
 .desk-coverage-cell.desk-ok {
@@ -100,7 +100,7 @@
 }
 
 .desk-coverage-legend span {
-    margin-right: 14px;
+    margin-inline-end: 14px;
     white-space: nowrap;
 }
 
@@ -122,7 +122,7 @@
 .desk-swatch-taken { background-color: #a7b1c2; }
 .desk-swatch-missed { background-color: #fff; border: 2px dashed #ed5565; }
 
-/* Break planner timeline: names on the left, bars positioned by percentage of the window on the right. */
+/* Break planner timeline: bars and time ticks use the same inline origin as the coverage strip. */
 .desk-timeline {
     position: relative;
     width: 100%;
@@ -142,7 +142,8 @@
 
 .desk-timeline-name {
     flex: 0 0 180px;
-    padding: 6px 8px 6px 0;
+    padding-block: 6px;
+    padding-inline: 0 8px;
     font-size: 12px;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -163,10 +164,10 @@
     position: absolute;
     top: 0;
     bottom: 0;
-    border-left: 1px solid #e7eaec;
+    border-inline-start: 1px solid #e7eaec;
     font-size: 10px;
     color: #999;
-    padding-left: 2px;
+    padding-inline-start: 2px;
     white-space: nowrap;
 }
 
@@ -174,7 +175,7 @@
     position: absolute;
     top: 0;
     bottom: 0;
-    border-left: 1px dotted #eee;
+    border-inline-start: 1px dotted #eee;
     pointer-events: none;
 }
 
@@ -182,7 +183,7 @@
     position: absolute;
     top: 0;
     bottom: 0;
-    border-left: 2px solid #ed5565;
+    border-inline-start: 2px solid #ed5565;
     pointer-events: none;
     z-index: 3;
 }
@@ -255,7 +256,7 @@
 }
 
 .desk-timeline-legend span {
-    margin-right: 14px;
+    margin-inline-end: 14px;
     white-space: nowrap;
 }
 

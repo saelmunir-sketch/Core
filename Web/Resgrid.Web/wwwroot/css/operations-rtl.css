@@ -1,0 +1,43 @@
+@media screen and (min-width: 769px) {
+    html[dir="rtl"] nav.module-navigation {
+        right: 0;
+        left: auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    html[dir="rtl"] body.body-small.mini-navbar #wrapper > nav.module-navigation {
+        right: 0;
+        left: auto;
+    }
+
+    html[dir="rtl"] body.body-small.mini-navbar #wrapper > #page-wrapper {
+        margin-inline: 0;
+    }
+}
+
+/* Bootstrap 3 uses physical alignment for form labels and table headers. */
+html[dir="rtl"] th {
+    text-align: start;
+}
+
+html[dir="rtl"] .dispatch-step-arrow {
+    transform: scaleX(-1);
+}
+
+@media (min-width: 768px) {
+    html[dir="rtl"] .dispatch-form .control-label {
+        text-align: end;
+    }
+
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-2,
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-4,
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-10 {
+        float: right;
+    }
+
+    html[dir="rtl"] .dispatch-form .form-group > .col-sm-offset-2 {
+        margin-left: 0;
+        margin-right: 16.66666667%;
+    }
+}

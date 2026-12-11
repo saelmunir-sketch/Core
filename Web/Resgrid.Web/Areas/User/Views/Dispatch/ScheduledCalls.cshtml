@@ -28,7 +28,7 @@
 		</ol>
 	</div>
 	<div class="col-sm-8">
-		<div class="btn-group top-page-buttons" style="float:right;padding-right:15px;">
+		<div class="btn-group top-page-buttons" style="float:inline-end;padding-inline-end:15px;">
 			<div class="buttons-actions">
 				<a title="@localizer["ActiveCallsHeader"]" class="btn btn-info" asp-controller="Dispatch" asp-action="Dashboard" asp-route-area="User">@localizer["ActiveCallsHeader"]</a>
 				<a title="@localizer["ArchivedCalls"]" class="btn btn-info" asp-controller="Dispatch" asp-action="ArchivedCalls" asp-route-area="User">@localizer["ArchivedCalls"]</a>
@@ -144,6 +144,13 @@
 			dueHelp: '@JsEncoder.Encode(recurringLocalizer["DueHelp"].Value)',
 			missedHelp: '@JsEncoder.Encode(recurringLocalizer["MissedHelp"].Value)',
 			alertsBanner: '@JsEncoder.Encode(recurringLocalizer["AlertsBanner"].Value)',
+			buttonText: {
+				today: '@JsEncoder.Encode(localizer["Today"].Value)',
+				month: '@JsEncoder.Encode(localizer["Month"].Value)',
+				week: '@JsEncoder.Encode(commonLocalizer["Week"].Value)',
+				day: '@JsEncoder.Encode(commonLocalizer["Day"].Value)',
+				list: '@JsEncoder.Encode(localizer["List"].Value)'
+			},
 			locale: '@JsEncoder.Encode(System.Globalization.CultureInfo.CurrentUICulture.Name)'
 		};
 	</script>

@@ -42,7 +42,7 @@
     </ol>
   </div>
   <div class="col-sm-8">
-    <div class="btn-group top-page-buttons buttons-actions" style="float:right;padding-right:15px;">
+    <div class="btn-group top-page-buttons buttons-actions" style="float:inline-end;padding-inline-end:15px;">
       @if (ClaimsAuthorizationHelper.CanViewRoutes())
       {
         <a id="routesButton" class="btn btn-inverse" asp-controller="Routes" asp-action="Index" asp-route-area="User">@localizer["Routes"]</a>
