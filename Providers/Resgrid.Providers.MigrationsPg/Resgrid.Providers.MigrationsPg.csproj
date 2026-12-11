@@ -13,6 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="Sql\M0439_AbyanDistrictDispatch.sql" />
     <EmbeddedResource Include="Sql\EF0001_PopulateOIDCDb.sql" />
     <EmbeddedResource Include="Sql\EF0003_PopulateDocDb.sql" />
     <EmbeddedResource Include="Sql\M0001_InitialMigration.sql">
